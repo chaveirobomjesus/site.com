@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Bom Jesus - Chaveiro</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <style>
+        .service-options .btn {
+    border-radius: 50px;             /* Bordas arredondadas */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.3); /* Sombra suave */
+    transition: all 0.2s ease;       /* Animação suave */
+    background-color: #0F172B;       /* Cor de fundo escuro */
+    color: #ffffff;                  /* Texto branco */
+           /* Borda azul primária do site */
+  }
+  
+  .service-options .btn:hover {
+    background-color: #D4A017;       /* Fundo azul primário ao passar o mouse */
+    color: #fff;    
+    border: #D4A017;                 /* Texto branco */
+  }
+  
+  .service-options .btn.selected {
+    background-color: #D4A017;       /* Amarelo quando selecionado */
+    color: #000;                     /* Texto preto para contraste */
+    border-color: #D4A017;
+    }
+    </style>
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Favicon -->
+    <link href="img/simbolo-logo.png" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600&family=Nunito:wght@600;700;800&family=Pacifico&display=swap" rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="lib/tempusdominus/css/tempusdominus-bootstrap-4.min.css" rel="stylesheet" />
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container-xxl bg-white p-0">
+        <!-- Spinner Start -->
+        <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+            <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">
+                <span class="sr-only">Loading...</span>
+            </div>
+        </div>
+        <!-- Spinner End -->
+
+
+        <!-- Navbar & Hero Start -->
+        <div class="container-xxl position-relative p-0">
+            <nav class="navbar navbar-expand-lg navbar-dark bg-dark px-4 px-lg-5 py-3 py-lg-0">
+                <a href="" class="navbar-brand p-0">
+                    <img src="img/logo-yellow-18.png" alt="Logo">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+                    <span class="fa fa-bars"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarCollapse">
+                    <div class="navbar-nav ms-auto py-0 pe-4">
+                        <a href="index.html" class="nav-item nav-link active">Home</a>
+                        <a href="about.html" class="nav-item nav-link">Sobre</a>
+                        <a href="service.html" class="nav-item nav-link">Serviços</a>
+                        <a href="contact.html" class="nav-item nav-link">Contatos</a>
+                    </div>
+                    <div class="d-flex align-items-center">
+                        <a class="btn btn-outline-light btn-social me-2" href="https://www.instagram.com/bomjesus_chaveiro/" target="_blank">
+                          <i class="fab fa-instagram"></i>
+                        </a>
+                        <a class="btn btn-outline-light btn-social me-2" href="https://www.facebook.com/profile.php?id=61581602026030" target="_blank">
+                            <i class="fab fa-facebook-f"></i>
+                          </a>
+                          <a
+                                href="https://wa.me/55081987639601"
+                                class="btn btn-primary btn-whatsapp py-sm-2 px-sm-4 ms-2"
+                                target="_blank"
+                                >
+                                <i class="fab fa-whatsapp me-2"></i> Falar no WhatsApp
+                            </a>
+                      </div>
+                    
+
+                </div>
+            </nav>
+
+            <div class="container-xxl py-2 bg-dark hero-header mb-2">
+                <div class="container my-5 py-5">
+                    <div class="row align-items-center g-5">
+                        <div class="col-lg-6 text-center text-lg-start">
+                            <h1 class="display-3 text-white animated slideInLeft">Profissionalismo que abre portas!</h1>
+                            <p class="text-white animated slideInLeft mb-4 pb-2">Assistência de emergência, abertura de portas, instalação de fechaduras digitais, cópias de chaves, manutenção de cofres e todos os serviços de chaveiro para residências, empresas e veículos.</p>
+                            <a
+                                href="https://wa.me/55081987639601"
+                                class="btn btn-primary btn-whatsapp py-sm-2 px-sm-4 ms-2"
+                                target="_blank"
+                                >
+                                <i class="fab fa-whatsapp me-2"></i> Falar no WhatsApp
+                            </a>
+
+
+                        </div>
+                        <div class="col-lg-6 text-center text-lg-end overflow-hidden">
+                            <img class="img-fluid" src="img/chave.giratoria.png" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Navbar & Hero End -->
+
+
+        <!-- Service Start -->
+        <div class="container-xxl py-5">
+            <div class="container">
+                <div class="row g-4">
+                    <div class="col-lg-3 col-sm-6 wow fadeInUp" data-wow-delay="0.3s">
+                        <div class="service-item rounded pt-3">
+                            <div class="p-4">
+                                <i class="fa fa-3x fa-key text-primary mb-4"></i>
+                                <h5>Cópias de Chaves</h5>
+                                <p>Fazemos cópias rápidas e precisas de chaves residenciais, comerciais e automotivas.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-3 col-sm-6 wow fadeInUp" data-wow-delay="0.5s">
+                        <div class="service-item rounded pt-3">
+                            <div class="p-4">
+                                <i class="fa fa-3x fa-door-open text-primary mb-4"></i>
+                                <h5>Abertura de Portas</h5>
+                                <p>Atendimento ágil em casos de portas trancadas ou perda de chaves.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-3 col-sm-6 wow fadeInUp" data-wow-delay="0.7s">
+                        <div class="service-item rounded pt-3">
+                            <div class="p-4">
+                                <i class="fa fa-3x fa-lock text-primary mb-4"></i>
+                                <h5>Troca de Fechaduras</h5>
+                                <p>Instalamos e substituímos fechaduras residenciais e comerciais com segurança.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-3 col-sm-6 wow fadeInUp" data-wow-delay="0.9s">
+                        <div class="service-item rounded pt-3">
+                            <div class="p-4">
+                                <i class="fa fa-3x fa-car text-primary mb-4"></i>
+                                <h5>Chaves Automotivas</h5>
+                                <p>Serviços especializados para chaves de carros, incluindo cópias e programação.</p>
+                            </div>
+                        </div>
+                    </div>
+                       
+        </div>
+        <!-- Service End -->
+
+
+        <!-- About Start -->
+        <div class="container-xxl py-5">
+            <div class="container">
+                <div class="row g-5 align-items-center">
+                    <div class="col-lg-6">
+                        <div class="row g-3">
+                            <div class="col-6 text-start">
+                                <img class="img-fluid rounded w-100 wow zoomIn" data-wow-delay="0.1s" src="img/keys2.jpg">
+                            </div>
+                            <div class="col-6 text-start">
+                                <img class="img-fluid rounded w-75 wow zoomIn" data-wow-delay="0.3s" src="img/keys1.jpg" style="margin-top: 25%;">
+                            </div>
+                            <div class="col-6 text-end">
+                                <img class="img-fluid rounded w-75 wow zoomIn" data-wow-delay="0.5s" src="img/keys3.jpg">
+                            </div>
+                            <div class="col-6 text-end">
+                                <img class="img-fluid rounded w-100 wow zoomIn" data-wow-delay="0.7s" src="img/keys4.jpg">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <h5 class="section-title ff-secondary text-start text-primary fw-normal">Sobre Nós</h5>
+                        <h1 class="mb-4">Bem-vindo à <i class="fa fa-key text-primary me-2"></i>Bom jesus chaveiro</h1>
+                        <p class="mb-4">Atuamos com dedicação para oferecer soluções seguras e eficientes em chaves, fechaduras e sistemas de segurança. Nossa missão é trazer tranquilidade e confiança para nossos clientes.</p>
+                        <p class="mb-4">Com experiência no setor, unimos agilidade e tecnologia para atender residências, empresas e veículos, sempre com foco na qualidade e no atendimento personalizado.</p>
+                        <div class="row g-4 mb-4">
+                            <div class="col-sm-6">
+                                <div class="d-flex align-items-center border-start border-5 border-primary px-3">
+                                    <h1 class="flex-shrink-0 display-5 text-primary mb-0" data-toggle="counter-up">+25</h1>
+                                    <div class="ps-4">
+                                        <p class="mb-0">Anos de</p>
+                                        <h6 class="text-uppercase mb-0">Experiência</h6>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <div class="d-flex align-items-center border-start border-5 border-primary px-3">
+                                    <h1 class="flex-shrink-0 display-5 text-primary mb-0" data-toggle="counter-up">+5000</h1>
+                                    <div class="ps-4">
+                                        <p class="mb-0">clientes</p>
+                                        <h6 class="text-uppercase mb-0">Atendimentos</h6>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <a
+                            href="https://wa.me/55081987639601"
+                            class="btn btn-primary btn-whatsapp py-sm-2 px-sm-4 ms-2"
+                            target="_blank"
+                            >
+                            <i class="fab fa-whatsapp me-2"></i> Falar no WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- About End -->
+
+        <!-- Formulário atendimento Start -->
+        <div class="container-xxl py-5 px-0 wow fadeInUp" data-wow-delay="0.1s">
+            <div class="row g-0">
+              <!-- Vídeo à esquerda -->
+              <div class="col-md-6">
+                <div class="video">
+                  <a href="https://youtu.be/8ecIQckPnA8" target="_blank" class="btn-play">
+                    <span></span>
+                  </a>
+                </div>
+              </div>
+          
+              <!-- Formulário à direita -->
+              <div class="col-md-6 bg-dark d-flex align-items-center">
+                <div class="p-5 wow fadeInUp" data-wow-delay="0.2s">
+                  <h5 class="section-title ff-secondary text-start text-primary fw-normal">Atendimento</h5>
+                  <h1 class="text-white mb-4">Solicite um Orçamento Online</h1>
+              
+                  <form id="whatsappForm" onsubmit="sendMail(); return false;">
+                    <div class="row g-3">
+                      <!-- Nome -->
+                      <div class="col-md-6">
+                        <div class="form-floating">
+                          <input type="text" class="form-control" id="name" placeholder="Seu nome" required>
+                          <label for="name">Seu Nome</label>
+                        </div>
+                      </div>
+              
+                      <!-- Telefone -->
+                      <div class="col-md-6">
+                        <div class="form-floating">
+                          <input type="tel" class="form-control" id="phone" placeholder="Seu telefone" required>
+                          <label for="phone">Telefone</label>
+                        </div>
+                      </div>
+              
+                      <!-- Tipo de Serviço -->
+                      <div class="col-12">
+                        <label class="form-label text-white mb-2">Tipo de Serviço</label>
+                        <div class="service-options mb-3">
+                          <button type="button" class="btn me-2 mb-2" data-value="Abertura de portas">Abertura de portas</button>
+                          <button type="button" class="btn me-2 mb-2" data-value="Troca de fechaduras">Troca de fechaduras</button>
+                          <button type="button" class="btn me-2 mb-2" data-value="Cópia de chaves">Cópia de chaves</button>
+                          <button type="button" class="btn me-2 mb-2" data-value="Cofres">Cofres</button>
+                          <button type="button" class="btn me-2 mb-2" data-value="Outro">Outro</button>
+                          <input type="hidden" id="service" name="service" required>
+                        </div>
+                      </div>
+              
+                      <!-- Descrição -->
+                      <div class="col-12">
+                        <div class="form-floating">
+                          <textarea class="form-control" placeholder="Descreva seu problema" id="message" style="height: 100px" required></textarea>
+                          <label for="message">Descrição</label>
+                        </div>
+                      </div>
+              
+                      <!-- Botão enviar -->
+                      <div class="col-12">
+                        <button class="btn btn-primary w-100 py-3" type="submit">Solicitar Orçamento</button>
+                      </div>
+              
+                    </div>
+                  </form>
+              
+                  <div id="formMessage" class="mt-3 text-center text-white"></div>
+              
+                </div>
+              </div>
+              
+              <!-- JS -->
+              <script>
+              // Seleção dos botões de serviço
+              const buttons = document.querySelectorAll('.service-options .btn');
+              const serviceInput = document.getElementById('service');
+              
+              buttons.forEach(btn => {
+                btn.addEventListener('click', () => {
+                  serviceInput.value = btn.getAttribute('data-value');
+                  buttons.forEach(b => b.classList.remove('selected'));
+                  btn.classList.add('selected');
+                });
+              });
+              
+              // Envio do formulário via mailto
+              function sendMail() {
+                const name = document.getElementById('name').value;
+                const phone = document.getElementById('phone').value;
+                const service = document.getElementById('service').value;
+                const message = document.getElementById('message').value;
+              
+                if (!service) {
+                  alert('Por favor, selecione um tipo de serviço.');
+                  return;
+                }
+              
+                const subject = encodeURIComponent("Novo orçamento solicitado");
+                const body = encodeURIComponent(
+                  `Nome: ${name}\nTelefone: ${phone}\nServiço: ${service}\nDescrição: ${message}`
+                );
+              
+                window.location.href = `mailto:bomjesuschaveiroo@gmail.com?subject=${subject}&body=${body}`;
+              
+                document.getElementById('formMessage').innerHTML = 
+                  "<span class='fw-bold text-white'>O cliente de email foi aberto. Clique em enviar para finalizar.</span>";
+              
+                // Reset do formulário
+                document.getElementById('whatsappForm').reset();
+                serviceInput.value = '';
+                buttons.forEach(b => b.classList.remove('selected'));
+              }
+              </script>
+              
+          
+        
+        <!-- Modal do vídeo - CRIAR VIDEO -->
+        <div class="modal fade" id="videoModal" tabindex="-1" aria-hidden="true">
+            <div class="modal-dialog modal-lg">
+                <div class="modal-content rounded-0">
+                    <div class="modal-header">
+                        <h5 class="modal-title">Youtube Video</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="ratio ratio-16x9">
+                            <iframe id="video" src="" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        
+        
+        <!-- atendimento end -->
+
+
+        <!-- Team Start -->
+        <div class="container-xxl pt-5 pb-3">
+            <div class="container">
+                <div class="text-center wow fadeInUp" data-wow-delay="0.1s">
+                    <h5 class="section-title ff-secondary text-center text-primary fw-normal">Equipe de Profissionais</h5>
+                    <h1 class="mb-5">Nossos Profissionais</h1>
+                </div>
+                <div class="row g-4">
+                    <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                        <div class="team-item text-center rounded overflow-hidden">
+                            <div class="rounded-circle overflow-hidden">
+                                <img class="img-fluid" src="img/ceo.jpg" alt="">
+                            </div>
+                            <h5 class="mb-0">Josimario Bezerra</h5>
+                            <small>CEO & Chaveiro</small>
+                            <div class="d-flex justify-content-center mt-3">
+                                <a class="btn btn-square btn-primary mx-1" href="https://www.facebook.com/josimario.bezerra.18" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                                <a class="btn btn-square btn-primary mx-1" href="https://www.instagram.com/bomjesus_chaveiro/" target="_blank"><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
+                        <div class="team-item text-center rounded overflow-hidden">
+                            <div class="rounded-circle overflow-hidden">
+                                <img class="img-fluid" src="img/diretora.png" alt="">
+                            </div>
+                            <h5 class="mb-0">Ulecia Maria</h5>
+                            <small>Sócia e Administradora</small>
+                            <div class="d-flex justify-content-center mt-3">
+                                <a class="btn btn-square btn-primary mx-1" href="https://www.facebook.com/ulecia.maria.5" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                                <a class="btn btn-square btn-primary mx-1" href="https://www.instagram.com/uleciam/" target="_blank"><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
+                        <div class="team-item text-center rounded overflow-hidden">
+                            <div class="rounded-circle overflow-hidden">
+                                <img class="img-fluid" src="img/marketing..png" alt="">
+                            </div>
+                            <h5 class="mb-0">Carla Andrade</h5>
+                            <small>Marketing & Designer Gráfica</small>
+                            <div class="d-flex justify-content-center mt-3">
+                                <a class="btn btn-square btn-primary mx-1" href="https://www.facebook.com/carla.mirele.7" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                                <a class="btn btn-square btn-primary mx-1" href="https://www.instagram.com/carla_mirelesouza/" target="_blank"><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.7s">
+                        <div class="team-item text-center rounded overflow-hidden">
+                            <div class="rounded-circle overflow-hidden">
+                                <img class="img-fluid" src="img/ti.jpg" alt="">
+                            </div>
+                            <h5 class="mb-0">Mario César</h5>
+                            <small>TI & Gestor de dados</small>
+                            <div class="d-flex justify-content-center mt-3">
+                                <a class="btn btn-square btn-primary mx-1" href="https://www.facebook.com/mario.cesar.549221" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                                <a class="btn btn-square btn-primary mx-1" href="https://www.instagram.com/_marioc3sar/" target="_blank"><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Team End -->
+
+
+        <!-- Testimonial Start -->
+        <div class="container-xxl py-5 wow fadeInUp" data-wow-delay="0.1s">
+            <div class="container">
+                <div class="text-center">
+                    <h5 class="section-title ff-secondary text-center text-primary fw-normal">Depoimentos</h5>
+                    <h1 class="mb-5">O que nossos clientes dizem</h1>
+                </div>
+                <div class="owl-carousel testimonial-carousel">
+                    <div class="testimonial-item bg-transparent border rounded p-4">
+                        <i class="fa fa-quote-left fa-2x text-primary mb-3"></i>
+                        <p>Serviço rápido e muito eficiente. Fiquei impressionada com a pontualidade e profissionalismo.</p>
+                        <div class="d-flex align-items-center">
+                            <img class="img-fluid flex-shrink-0 rounded-circle" src="img/testimonial-1.jpg" style="width: 50px; height: 50px;">
+                            <div class="ps-3">
+                                <h5 class="mb-1">Maria Oliveira</h5>
+                                <small>Comerciante</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-item bg-transparent border rounded p-4">
+                        <i class="fa fa-quote-left fa-2x text-primary mb-3"></i>
+                        <p>Recomendo totalmente! Resolveram meu problema de chave em poucos minutos e com atenção.</p>
+                        <div class="d-flex align-items-center">
+                            <img class="img-fluid flex-shrink-0 rounded-circle" src="img/testimonial-2.jpg" style="width: 50px; height: 50px;">
+                            <div class="ps-3">
+                                <h5 class="mb-1">José da Silva</h5>
+                                <small>Professor</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-item bg-transparent border rounded p-4">
+                        <i class="fa fa-quote-left fa-2x text-primary mb-3"></i>
+                        <p>Excelente atendimento! Profissional competente e simpático. Voltaria a contratar sem dúvida.</p>
+                        <div class="d-flex align-items-center">
+                            <img class="img-fluid flex-shrink-0 rounded-circle" src="img/testimonial-3.jpg" style="width: 50px; height: 50px;">
+                            <div class="ps-3">
+                                <h5 class="mb-1">Carlos Souza</h5>
+                                <small>Motorista</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-item bg-transparent border rounded p-4">
+                        <i class="fa fa-quote-left fa-2x text-primary mb-3"></i>
+                        <p>Muito confiável! Me senti segura ao solicitar os serviços. Atendimento de primeira.</p>
+                        <div class="d-flex align-items-center">
+                            <img class="img-fluid flex-shrink-0 rounded-circle" src="img/testimonial-4.jpg" style="width: 50px; height: 50px;">
+                            <div class="ps-3">
+                                <h5 class="mb-1">Ana Beatriz Lima</h5>
+                                <small>Enfermeira</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Testimonial End -->
+        
+
+        <!-- Footer Start -->
+        <div class="container-fluid bg-dark text-light footer pt-5 mt-5 wow fadeIn" data-wow-delay="0.1s">
+            <div class="container py-5">
+              <div class="row g-5">
+                <div class="col-lg-3 col-md-6">
+                  <h4 class="section-title ff-secondary text-start text-primary fw-normal mb-4">Empresa</h4>
+                  <a class="btn btn-link" href="about.html">Sobre Nós</a>
+                  <a class="btn btn-link" href="contact.html">Contatos</a>
+                  <a class="btn btn-link" href="service.html">Serviços</a>
+                  <a class="btn btn-link" href="politica.html" target="_blank">Política de Privacidade</a>
+                  <a class="btn btn-link" href="termos.html" target="_blank">Termos & Condições</a>
+                </div>
+          
+                <div class="col-lg-3 col-md-6">
+                  <h4 class="section-title ff-secondary text-start text-primary fw-normal mb-4">Contatos</h4>
+                  <p class="mb-2"><i class="fa fa-map-marker-alt me-3"></i>Rua da Hora, 150, Espinheiro-Recife.</p>
+                  <p class="mb-2"><i class="fa fa-phone-alt me-3"></i>081 98763-9601</p>
+                  <p class="mb-2"><i class="fa fa-envelope me-3"></i>bomjesuschaaveiroo@gmail.com</p>
+                  <div class="d-flex pt-2">
+                    <a
+                    class="btn btn-outline-light btn-social"
+                    href="https://wa.me/55081987639601"
+                    target="_blank"
+                    >
+                    <i class="fab fa-whatsapp"></i>
+                    </a>
+                    <a class="btn btn-outline-light btn-social" href="https://www.facebook.com/profile.php?id=61581602026030" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <a class="btn btn-outline-light btn-social" href="https://www.instagram.com/bomjesus_chaveiro/" target="_blank"><i class="fab fa-instagram"></i></a>
+                  </div>
+                  
+                </div>
+          
+                <div class="col-lg-3 col-md-6">
+                  <h4 class="section-title ff-secondary text-start text-primary fw-normal mb-4">Horário de Atendimento</h4>
+                  <h5 class="text-light fw-normal">Segunda à Sexta</h5>
+                  <p>09:00 - 16:00</p>
+                  <h5 class="text-light fw-normal">Sábado</h5>
+                  <p>Atendimento sob agendamento</p>
+                </div>
+              </div>
+            </div>
+          
+            <!-- Copyright dentro da caixa azul -->
+            <div class="container">
+              <div class="copyright text-center pt-4" style="border-top: 1px solid rgba(255,255,255,0.1);">
+                &copy; <a class="border-bottom" href="#">Bom Jesus Chaveiro</a>, Todos os Direitos Reservados.<br>
+                Designed By <a class="border-bottom" href="https://htmlcodex.com" target="_blank">HTML Codex</a><br><br>
+                Distributed By <a class="border-bottom" href="https://themewagon.com" target="_blank">ThemeWagon</a>
+              </div>
+            </div>
+          </div>
+          
+        <!-- Footer End -->
+
+
+        <!-- Back to Top -->
+        <a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top"><i class="bi bi-arrow-up"></i></a>
+    </div>
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/tempusdominus/js/moment.min.js"></script>
+    <script src="lib/tempusdominus/js/moment-timezone.min.js"></script>
+    <script src="lib/tempusdominus/js/tempusdominus-bootstrap-4.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
